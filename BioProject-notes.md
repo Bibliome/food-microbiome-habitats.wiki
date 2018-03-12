@@ -39,4 +39,11 @@
       * `@taxid` : NCBI taxonomy identifier **Not sure the strain taxid is given, might be the species or subspecies**
       * Layer `taxa` spanning the whole section, with `@taxid`
       * **The organism is not always recorded, might need to search in other sections**
+    * `isolation_source` : isolation source attribute, **not always recorded, might be present in other sections**
+    * `host` : host attribute
+    * `sample type` : sample type attribute
+    * `geo_loc_name` : geographical location attribute
+    * `altitude` : altitude attribute
+    * `lat_lon` : latitude-longitude coordinates attribute
+
 
